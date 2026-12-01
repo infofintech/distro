@@ -1,77 +1,236 @@
 {
-    "000": {
-        "title": "Dutch East India Company",
+    "android": {
+        "title": "Android 17 (Cinnamon Bun)",
         "language": {
-            "AE": "شركة شرق الهند الهولندية",
-            "BY": "Галандская Ост-Індская кампанія",
-            "CH": "Imperialismo Europeene",
-            "CN": "荷兰东印度公司：史上第一家跨国公司",
-            "CY": "Ολλανδική Εταιρεία Ανατολικής Ινδίας",
-            "GR": "Ολλανδική Εταιρεία Ανατολικής Ινδίας",
-            "IQ": "شركة شرق الهند الهولندية",
-            "IR": "شركة شرق الهند الهولندية",
-            "JP": "オランダ東インド会社: 史上初の多国籍企業",
-            "KP": "네덜란드 동인도 회사: 최초의 다국적 기업",
-            "KR": "네덜란드 동인도 회사: 최초의 다국적 기업",
-            "KW": "شركة شرق الهند الهولندية",
-            "QA": "شركة شرق الهند الهولندية",
-            "RR": "Нидерландская Остъиндская купеческая дружина",
-            "RU": "Голландская Ост-Индская компания",
-            "SA": "شركة شرق الهند الهولندية",
-            "SP": "Imperialismo Europeene",
-            "TW": "荷蘭東印度公司：史上第一家跨國公司",
-            "UA": "Голландська Ост-Індська компанія",
-            "VA": "Imperialismo Europeene"
+            "CY": "Android 17 (Cinnamon Bun)",
+            "GR": "Android 17 (Cinnamon Bun)",
+            "RU": "Android 17 (Cinnamon Bun)",
+            "UA": "Android 17 (Cinnamon Bun)"
         }
     },
-    "001": {
-        "title": "Meiji Restoration in Japan",
+    "archlinux": {
+        "title": "Arch Linux ([uname -s] [uname -r] [uname -m])",
         "language": {
-            "AE": "استعادة ميجي اليابانية",
-            "BY": "Рэстаўрацыя Мэйдзі ў Японіі",
-            "CH": "Imperialismo Giapponese",
-            "CN": "明治维新与西方世界影响时期的日本",
-            "CY": "Αποκατάσταση Μεϊτζί στην Ιαπωνία",
-            "GR": "Αποκατάσταση Μεϊτζί στην Ιαπωνία",
-            "IQ": "استعادة ميجي اليابانية",
-            "IR": "استعادة ميجي اليابانية",
-            "JP": "明治維新と西洋の影響下における日本",
-            "KP": "메이지 유신과 일본의 서구 세계 영향 시대",
-            "KR": "메이지 유신과 일본의 서구 세계 영향 시대",
-            "KW": "استعادة ميجي اليابانية",
-            "QA": "استعادة ميجي اليابانية",
-            "RR": "Возобновление светлого владства въ Японии",
-            "RU": "Реставрация Мэйдзи в Японии",
-            "SA": "استعادة ميجي اليابانية",
-            "SP": "Imperialismo Giapponese",
-            "TW": "明治維新與西方世界影響時期的日本",
-            "UA": "Реставрація Мейдзі в Японії",
-            "VA": "Imperialismo Giapponese"
+            "CY": "Arch Linux ([uname -s] [uname -r] [uname -m])",
+            "GR": "Arch Linux ([uname -s] [uname -r] [uname -m])",
+            "RU": "Arch Linux ([uname -s] [uname -r] [uname -m])",
+            "UA": "Arch Linux ([uname -s] [uname -r] [uname -m])"
         }
     },
-    "002": {
-        "title": "Le [french] du [title^1]",
+    "arcolinux": {
+        "title": "ArcoLinux 24.03.01",
         "language": {
-            "AE": "[french] في عهد [title^1] الثامن",
-            "BY": "[french] [title^1]",
-            "CH": "Imperialismo Bonapartisme",
-            "CN": "《[title^1]》巴的 [french]日",
-            "CY": "[french] του [title^1]",
-            "GR": "[french] του [title^1]",
-            "IQ": "[french] في عهد [title^1] الثامن",
-            "IR": "[french] في عهد [title^1] الثامن",
-            "JP": "《[title^1]》の [french]日",
-            "KP": "[title^1] [french]일",
-            "KR": "[title^1] [french]일",
-            "KW": "[french] في عهد [title^1] الثامن",
-            "QA": "[french] في عهد [title^1] الثامن",
-            "RR": "[french] [title^1]",
-            "RU": "[french] [title^1]",
-            "SA": "[french] في عهد [title^1] الثامن",
-            "SP": "Imperialismo Bonapartisme",
-            "TW": "《[title^1]》巴的 [french]日",
-            "UA": "[french] [title^1]",
-            "VA": "Imperialismo Bonapartisme"
+            "CY": "ArcoLinux 24.03.01",
+            "GR": "ArcoLinux 24.03.01",
+            "RU": "ArcoLinux 24.03.01",
+            "UA": "ArcoLinux 24.03.01"
+        }
+    },
+    "bionic": {
+        "title": "Ubuntu 18.04 LTS (Bionic Beaver)",
+        "language": {
+            "CY": "Ubuntu 18.04 LTS (Bionic Beaver)",
+            "GR": "Ubuntu 18.04 LTS (Bionic Beaver)",
+            "RU": "Ubuntu 18.04 LTS (Bionic Beaver)",
+            "UA": "Ubuntu 18.04 LTS (Bionic Beaver)"
+        }
+    },
+    "centos": {
+        "title": "CentOS Stream 10",
+        "language": {
+            "CY": "CentOS Stream 10",
+            "GR": "CentOS Stream 10",
+            "RU": "CentOS Stream 10",
+            "UA": "CentOS Stream 10"
+        }
+    },
+    "chromeos": {
+        "title": "ChromeOS 158",
+        "language": {
+            "CY": "ChromeOS 158",
+            "GR": "ChromeOS 158",
+            "RU": "ChromeOS 158",
+            "UA": "ChromeOS 158"
+        }
+    },
+    "cosmic": {
+        "title": "Ubuntu 18.10 (Cosmic Cuttlefish)",
+        "language": {
+            "CY": "Ubuntu 18.10 (Cosmic Cuttlefish)",
+            "GR": "Ubuntu 18.10 (Cosmic Cuttlefish)",
+            "RU": "Ubuntu 18.10 (Cosmic Cuttlefish)",
+            "UA": "Ubuntu 18.10 (Cosmic Cuttlefish)"
+        }
+    },
+    "debian": {
+        "title": "Debian 13.7 (Trixie)",
+        "language": {
+            "CY": "Debian 13.7 (Trixie)",
+            "GR": "Debian 13.7 (Trixie)",
+            "RU": "Debian 13.7 (Trixie)",
+            "UA": "Debian 13.7 (Trixie)"
+        }
+    },
+    "disco": {
+        "title": "Ubuntu 19.04 (Disco Dingo)",
+        "language": {
+            "CY": "Ubuntu 19.04 (Disco Dingo)",
+            "GR": "Ubuntu 19.04 (Disco Dingo)",
+            "RU": "Ubuntu 19.04 (Disco Dingo)",
+            "UA": "Ubuntu 19.04 (Disco Dingo)"
+        }
+    },
+    "elementary": {
+        "title": "elementary OS 8.1.1 (Circe)",
+        "language": {
+            "CY": "elementary OS 8.1.1 (Circe)",
+            "GR": "elementary OS 8.1.1 (Circe)",
+            "RU": "elementary OS 8.1.1 (Circe)",
+            "UA": "elementary OS 8.1.1 (Circe)"
+        }
+    },
+    "eoan": {
+        "title": "Ubuntu 19.10 (Eoan Ermine)",
+        "language": {
+            "CY": "Ubuntu 19.10 (Eoan Ermine)",
+            "GR": "Ubuntu 19.10 (Eoan Ermine)",
+            "RU": "Ubuntu 19.10 (Eoan Ermine)",
+            "UA": "Ubuntu 19.10 (Eoan Ermine)"
+        }
+    },
+    "fedora": {
+        "title": "Fedora Linux 45",
+        "language": {
+            "CY": "Fedora Linux 45",
+            "GR": "Fedora Linux 45",
+            "RU": "Fedora Linux 45",
+            "UA": "Fedora Linux 45"
+        }
+    },
+    "firefoxos": {
+        "title": "Firefox OS 2.6",
+        "language": {
+            "CY": "Firefox OS 2.6",
+            "GR": "Firefox OS 2.6",
+            "RU": "Firefox OS 2.6",
+            "UA": "Firefox OS 2.6"
+        }
+    },
+    "focal": {
+        "title": "Ubuntu 20.04 LTS (Focal Fossa)",
+        "language": {
+            "CY": "Ubuntu 20.04 LTS (Focal Fossa)",
+            "GR": "Ubuntu 20.04 LTS (Focal Fossa)",
+            "RU": "Ubuntu 20.04 LTS (Focal Fossa)",
+            "UA": "Ubuntu 20.04 LTS (Focal Fossa)"
+        }
+    },
+    "groovy": {
+        "title": "Ubuntu 20.10 (Groovy Gorilla)",
+        "language": {
+            "CY": "Ubuntu 20.10 (Groovy Gorilla)",
+            "GR": "Ubuntu 20.10 (Groovy Gorilla)",
+            "RU": "Ubuntu 20.10 (Groovy Gorilla)",
+            "UA": "Ubuntu 20.10 (Groovy Gorilla)"
+        }
+    },
+    "hirsute": {
+        "title": "Ubuntu 21.04 (Hirsute Hippo)",
+        "language": {
+            "CY": "Ubuntu 21.04 (Hirsute Hippo)",
+            "GR": "Ubuntu 21.04 (Hirsute Hippo)",
+            "RU": "Ubuntu 21.04 (Hirsute Hippo)",
+            "UA": "Ubuntu 21.04 (Hirsute Hippo)"
+        }
+    },
+    "impish": {
+        "title": "Ubuntu 21.10 (Impish Indri)",
+        "language": {
+            "CY": "Ubuntu 21.10 (Impish Indri)",
+            "GR": "Ubuntu 21.10 (Impish Indri)",
+            "RU": "Ubuntu 21.10 (Impish Indri)",
+            "UA": "Ubuntu 21.10 (Impish Indri)"
+        }
+    },
+    "kalilinux": {
+        "title": "Kali Linux 2026.3 (rolling release)",
+        "language": {
+            "CY": "Kali Linux 2026.3 (rolling release)",
+            "GR": "Kali Linux 2026.3 (rolling release)",
+            "RU": "Kali Linux 2026.3 (rolling release)",
+            "UA": "Kali Linux 2026.3 (rolling release)"
+        }
+    },
+    "kinetic": {
+        "title": "Ubuntu 22.10 (Kinetic Kudu)",
+        "language": {
+            "CY": "Ubuntu 22.10 (Kinetic Kudu)",
+            "GR": "Ubuntu 22.10 (Kinetic Kudu)",
+            "RU": "Ubuntu 22.10 (Kinetic Kudu)",
+            "UA": "Ubuntu 22.10 (Kinetic Kudu)"
+        }
+    },
+    "linuxmint": {
+        "title": "Linux Mint 22.3 (Zena)",
+        "language": {
+            "CY": "Linux Mint 22.3 (Zena)",
+            "GR": "Linux Mint 22.3 (Zena)",
+            "RU": "Linux Mint 22.3 (Zena)",
+            "UA": "Linux Mint 22.3 (Zena)"
+        }
+    },
+    "lunar": {
+        "title": "Ubuntu 23.04 (Lunar Lobster)",
+        "language": {
+            "CY": "Ubuntu 23.04 (Lunar Lobster)",
+            "GR": "Ubuntu 23.04 (Lunar Lobster)",
+            "RU": "Ubuntu 23.04 (Lunar Lobster)",
+            "UA": "Ubuntu 23.04 (Lunar Lobster)"
+        }
+    },
+    "mageia": {
+        "title": "Mageia 10",
+        "language": {
+            "CY": "Mageia 10",
+            "GR": "Mageia 10",
+            "RU": "Mageia 10",
+            "UA": "Mageia 10"
+        }
+    },
+    "manjaro": {
+        "title": "Manjaro 27.0 (Caldonia)",
+        "language": {
+            "CY": "Manjaro 27.0 (Caldonia)",
+            "GR": "Manjaro 27.0 (Caldonia)",
+            "RU": "Manjaro 27.0 (Caldonia)",
+            "UA": "Manjaro 27.0 (Caldonia)"
+        }
+    },
+    "mantic": {
+        "title": "Ubuntu 23.10 (Mantic Minotaur)",
+        "language": {
+            "CY": "Ubuntu 23.10 (Mantic Minotaur)",
+            "GR": "Ubuntu 23.10 (Mantic Minotaur)",
+            "RU": "Ubuntu 23.10 (Mantic Minotaur)",
+            "UA": "Ubuntu 23.10 (Mantic Minotaur)"
+        }
+    },
+    "opensuse": {
+        "title": "openSUSE Leap 16.1",
+        "language": {
+            "CY": "openSUSE Leap 16.1",
+            "GR": "openSUSE Leap 16.1",
+            "RU": "openSUSE Leap 16.1",
+            "UA": "openSUSE Leap 16.1"
+        }
+    },
+    "slackware": {
+        "title": "Slackware 15.0",
+        "language": {
+            "CY": "Slackware 15.0",
+            "GR": "Slackware 15.0",
+            "RU": "Slackware 15.0",
+            "UA": "Slackware 15.0"
         }
     }
 }
